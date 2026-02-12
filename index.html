@@ -1,14 +1,178 @@
 <!doctype html>
-<html>
+<html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>My landing page</title>
-    <!-- CHANGE THESE VALUES -->
+    <title>Chess Lessons</title>
     <link rel="stylesheet" href="reset.css" />
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <!-- ADD YOUR CODE HERE -->
+    <header>
+      <nav aria-label="Primary">
+        <a href="#top">Chess Lessons</a>
+        <ul>
+          <li><a href="#who">Who it’s for</a></li>
+          <li><a href="#benefits">Benefits</a></li>
+          <li><a href="#how">How it works</a></li>
+          <li><a href="#lessons">Lessons</a></li>
+          <li><a href="#coach">Coach</a></li>
+        </ul>
+        <a href="#cta">Book a free trial</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section aria-labelledby="hero-title">
+        <h1 id="hero-title">Learn Chess the Smart Way - From Beginner to Tournament Level</h1>
+        <p>
+          Clear, structured lessons for kids, teens, and adults. Improve tactics, strategy, and confidence with
+          personalized coaching.
+        </p>
+
+        <p>
+          <a href="#cta">Book a Free Trial Lesson</a>
+          <a href="#lessons">See Lesson Options</a>
+        </p>
+
+        <ul aria-label="Quick highlights">
+          <li>Personalized training plan</li>
+          <li>Game analysis + practical drills</li>
+          <li>Progress tracking</li>
+        </ul>
+
+      </section>
+
+      <section id="who" aria-labelledby="who-title">
+        <h2 id="who-title">Who These Lessons Are For</h2>
+        <p>Pick the path that matches your level and goals.</p>
+
+        <div>
+          <article>
+            <h3>Complete Beginners</h3>
+            <p>Learn the rules, basic tactics, and how to play confidently without feeling overwhelmed.</p>
+          </article>
+
+          <article>
+            <h3>Intermediate Players</h3>
+            <p>Stop blundering, spot tactics faster, and learn plans you can use in real games.</p>
+          </article>
+
+          <article>
+            <h3>Competitive Students</h3>
+            <p>Openings, endgames, and tournament preparation to improve your rating efficiently.</p>
+          </article>
+
+        </div>
+      </section>
+
+      <!-- HOW IT WORKS -->
+      <section id="how" aria-labelledby="how-title">
+        <h2 id="how-title">How It Works</h2>
+
+        <ol>
+          <li>
+            <h3>Book a trial lesson</h3>
+            <p>We’ll identify your level, strengths, and biggest improvement areas.</p>
+          </li>
+          <li>
+            <h3>Get your personalised plan</h3>
+            <p>You’ll receive a clear training path with puzzles, themes, and review steps.</p>
+          </li>
+          <li>
+            <h3>Train weekly and track progress</h3>
+            <p>Lessons & homework that actually helps you win more games.</p>
+          </li>
+        </ol>
+      </section>
+
+      <section id="lessons" aria-labelledby="lessons-title">
+        <h2 id="lessons-title">Lesson Formats</h2>
+
+        <div>
+          <article>
+            <h3>1-on-1 Coaching</h3>
+            <p>Best for fast improvement with personalised feedback and game review.</p>
+            <ul>
+              <li>Customised openings and endgames</li>
+              <li>Analysis of your games</li>
+              <li>Training plan between lessons</li>
+            </ul>
+          </article>
+
+          <article>
+            <h3>Online Lessons</h3>
+            <p>Train from anywhere using an interactive board and shared analysis.</p>
+            <ul>
+              <li>Screen-share + annotated boards</li>
+              <li>Recorded notes or recap</li>
+              <li>Flexible scheduling</li>
+            </ul>
+          </article>
+
+        </div>
+      </section>
+
+      <section id="coach" aria-labelledby="coach-title">
+        <h2 id="coach-title">Meet Your Coach</h2>
+
+        <figure>
+          <img src="coach.jpg" alt="Portrait of the chess coach" />
+          <figcaption>
+            <p><strong>Coach Name</strong> - Chess Instructor</p>
+          </figcaption>
+        </figure>
+
+        <ul>
+          <li>FIDE Rating: <span>2200</span></li>
+          <li>Years of coaching: <span>10</span></li>
+          <li>Students coached: <span>200+</span></li>
+        </ul>
+
+      </section>
+
+      <section id="cta" aria-labelledby="cta-title">
+        <h2 id="cta-title">Ready to Improve?</h2>
+        <p>Book a free trial lesson and get a clear plan to level up your chess.</p>
+
+        <form action="#" method="post" aria-label="Book a trial lesson">
+          <fieldset>
+            <legend>Book your trial</legend>
+
+            <p>
+              <label for="name">Name</label><br />
+              <input id="name" name="name" type="text" autocomplete="name" required />
+            </p>
+
+            <p>
+              <label for="email">Email</label><br />
+              <input id="email" name="email" type="email" autocomplete="email" required />
+            </p>
+
+            <p>
+              <label for="level">Current level</label><br />
+              <select id="level" name="level" required>
+                <option value="" selected disabled>Select one</option>
+                <option value="beginner">Beginner</option>
+                <option value="intermediate">Intermediate</option>
+                <option value="competitive">Competitive</option>
+              </select>
+            </p>
+
+            <button type="submit">Request Trial Lesson</button>
+          </fieldset>
+        </form>
+
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; <span>2026</span> Chess Lessons.</p>
+      <nav aria-label="Footer">
+        <ul>
+          <li><a href="#top">Back to top</a></li>
+        </ul>
+      </nav>
+    </footer>
   </body>
 </html>
