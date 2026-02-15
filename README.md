@@ -1,24 +1,43 @@
-# Lab 2 - Landing page
+# ♟️ Chess Lessons Landing Page
 
-Create a web page for your/friends/relatives business (example: car-rent, cookies-shop, crypto-scam)
+## Overview
 
-> For a maximal grade, the website should be for a real client (your/friends/relatives business), otherwise -1-2 points
+This project is a landing page for a chess coaching website.
+It presents coaching services, lesson formats, instructor information, and a call-to-action for booking a free trial lesson. The design focuses on structured content and a chess-themed visual style.
 
-## Customer requirements
+---
 
-- Some form of navigation to sections (links, buttons)
-- Call to action
-- At least 4 sections ([see examples](https://webflow.com/blog/high-converting-landing-page))
-- Pleasant to the eyes
+## Demo
 
-## Dev requirements
+The site can be accesed [here](https://augustin-ploteanu.github.io/tum-web-lab2).
 
-- Use vanilla CSS and HTML (no frameworks)
-- Have a decent git history (no one commit)
-- The page should be deployed on a free hosting service (example: GitHub Pages, Vercel, Netlify)
-- Project repo should have a README with a short description of the landing page topic, screenshots, and a link to the live demo
+---
 
-## Other requirements:
+## Sections Included
 
-- For potential maximal mark, a WIP version should be submitted during the class
-- Use index.html, reset.css
+* Hero Section
+* Who These Lessons Are For
+* How It Works
+* Lesson Formats
+* Meet Your Coach
+* Call To Action (Trial Booking)
+
+---
+
+## Design Features
+
+* Checkerboard background inspired by chess boards
+* Colour accents: blue, gold, green
+* Rounded card components with subtle shadows
+* Decorative gradient underline for section titles
+* Chess-piece icons used as thematic bullets
+
+---
+
+## Screenshots
+
+![1](screenshots/1.png)
+
+![2](screenshots/2.png)
+
+![3](screenshots/3.png)
